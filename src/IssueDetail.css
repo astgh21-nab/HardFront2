@@ -1,0 +1,141 @@
+/* Գլխավոր container */
+.issue-detail-container {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 25px 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.navbar1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #0052cc;
+    color: #fff;
+}
+.navbar1 .logo {
+    font-weight: bold;
+}
+
+.navbar1 .back-link {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.create-btn {
+    background: #ffffff;
+    border: none;
+    color: #0052cc;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Գլխավոր վերնագիր */
+.issue-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #0052cc;
+}
+
+
+/* Հապավումն ու կարգավիճակ */
+.issue-key-status {
+  font-size: 1rem;
+  color: #6b778c;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Status շապիկ */
+.issue-status {
+  padding: 3px 12px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-radius: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: white;
+  min-width: 90px;
+  text-align: center;
+}
+
+/* Status ներկումներ ըստ վիճակի */
+.issue-status.Open { background-color: #80bbec; }
+.issue-status.InProgress { background-color: #5a5cf1; }
+.issue-status.Done { background-color: #0dac27; }
+.issue-status.Waiting { background-color: #ffab00; }
+
+/* Սեկցիայի վերնագիր */
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e1e4ea;
+  padding-bottom: 5px;
+  color: #172b4d;
+}
+
+/* Տեքստի բլոկներ */
+.issue-description, .issue-info {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+  white-space: pre-wrap;
+  margin-bottom: 20px;
+}
+
+/* Info table */
+.issue-info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.issue-info-table th,
+.issue-info-table td {
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e1e4ea;
+}
+.issue-info-table th {
+  width: 180px;
+  font-weight: 600;
+  color: #42526e;
+  background-color: #f4f5f7;
+}
+.issue-info-table td {
+  color: #172b4d;
+}
+
+/* Reporter & Assignee info */
+.issue-people {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+.issue-people div {
+  font-size: 0.95rem;
+  color: #4c566a;
+}
+
+/* Hover animation */
+.issue-info-table tr:hover {
+  background-color: #f0f4ff;
+}
+
+/* Small responsive */
+@media (max-width: 600px) {
+  .issue-detail-container { padding: 15px 20px; }
+  .issue-people { flex-direction: column; gap: 10px; }
+  .issue-info-table th { width: 140px; }
+}

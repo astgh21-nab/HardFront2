@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Ticketing System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">📌 TicketSys</div>
+    <button class="create-btn">Create</button>
+</header>
+
+<div class="container">
+    <aside class="sidebar">
+
+        <!-- ALL SPACES HEADER -->
+        <div class="all-spaces-header">
+            <a href="/spaces.html" class="all-spaces-link">
+                <span>All Spaces</span>
+            </a>
+        </div>
+
+        <!-- SPACES LIST -->
+        <div class="spaces-list">
+
+            <!-- IT Service Desk -->
+            <div class="space">
+                <h4>IT Service Desk</h4>
+                <ul>
+                    <li data-space="it" data-filter="all" class="active">All Tickets</li>
+                    <li data-space="it" data-filter="open">All Open</li>
+                </ul>
+            </div>
+
+            <!-- Incident Management -->
+            <div class="space">
+                <h4>Incident Management</h4>
+                <ul>
+                    <li data-space="incident" data-filter="all">All Tickets</li>
+                    <li data-space="incident" data-filter="open">All Open</li>
+                </ul>
+            </div>
+
+            <!-- Maintenance Service Desk -->
+            <div class="space">
+                <h4>Maintenance Service Desk</h4>
+                <ul>
+                    <li data-space="maintenance" data-filter="all">All Tickets</li>
+                    <li data-space="maintenance" data-filter="open">All Open</li>
+                </ul>
+            </div>
+
+            <!-- CRM Service Desk -->
+            <div class="space">
+                <h4>CRM Service Desk</h4>
+                <ul>
+                    <li data-space="crm" data-filter="all">All Tickets</li>
+                    <li data-space="crm" data-filter="open">All Open</li>
+                </ul>
+            </div>
+
+            <!-- Database Administration Service Desk -->
+            <div class="space">
+                <h4>Database Administration Service Desk</h4>
+                <ul>
+                    <li data-space="database" data-filter="all">All Tickets</li>
+                    <li data-space="database" data-filter="open">All Open</li>
+                </ul>
+            </div>
+
+        </div>
+    </aside>
+
+    <main class="content">
+        <h2 id="queueTitle">IT Service Desk – All Tickets</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Key</th>
+                    <th>Summary</th>
+                    <th>Status</th>
+                    <th>Assignee</th>
+                    <th>Reporter</th>
+                </tr>
+            </thead>
+            <tbody id="issuesTable"></tbody>
+        </table>
+    </main>
+</div>
+
+<script type="module" src="src/main.js"></script>
+
+</body>
+</html>

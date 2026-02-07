@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Spaces Tickets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <a href="/" class="back-link">← Back</a>
+  <div class="logo">📌 TicketSys</div>
+</header>
+
+<div class="container">
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="content">
+    <h2 id="queueTitle"></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Key</th>
+          <th>Summary</th>
+          <th>Status</th>
+          <th>Assignee</th>
+          <th>Reporter</th>
+        </tr>
+      </thead>
+      <tbody id="issuesTable"></tbody>
+    </table>
+  </main>
+</div>
+
+<script type="module" src="/src/space.js"></script>
+</body>
+</html>

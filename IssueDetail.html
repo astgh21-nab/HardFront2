@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issue Detail</title>
+  <link rel="stylesheet" href="src/IssueDetail.css">
+</head>
+<body>
+  <div id="issue-container"></div>
+
+
+  <script type="module">
+    // ====== Դատա (issues.js) ======
+    export const issues = [
+      { key: "IT-101", space: "it", summary: "VPN not connecting", description: "User cannot connect to VPN from external network.", status: "Open", assignee: "Unassigned", reporter: "Arsen Hakobyan" },
+      { key: "IT-102", space: "it", summary: "Email not syncing", description: "Outlook emails are not syncing on user's laptop.", status: "Done", assignee: "Karen Harutyunyan", reporter: "Lusine Sargsyan" },
+      { key: "IT-103", space: "it", summary: "Laptop running slow", description: "Laptop performance is slow after latest update.", status: "In Progress", assignee: "Hayk Grigoryan", reporter: "Mariam Petrosyan" },
+      // …այլ հայտեր նույն ձևով
+    ];
+
+    // ====== IssueDetail.js ======
+    export function renderIssueDetail(issue, containerId) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = `
+        <div class="issue-detail-container">
+          <div class="issue-title">${issue.summary}</div>
+          <div class="issue-key-status">
+            <span>${issue.key}</span>
+            <span class="issue-status ${issue.status.replace(/\s/g,'')}">${issue.status}</span>
+          </div>
+
+          <div class="section-title">Description</div>
+          <div class="issue-description">${issue.description || '<em>No description provided</em>'}</div>
+
+          <div class="section-title">Information</div>
+          <table class="issue-info-table">
+            <tr><th>Assignee</th><td>${issue.assignee || '<em>Unassigned</em>'}</td></tr>
+            <tr><th>Reporter</th><td>${issue.reporter || '<em>Unknown</em>'}</td></tr>
+            <tr><th>Project / Space</th><td>${issue.space || '<em>Unknown</em>'}</td></tr>
+            <tr><th>Status</th><td>${issue.status}</td></tr>
+          </table>
+        </div>
+      `;
+    }
+
+    // ====== Օրինակ՝ առաջին հայտը ցուցադրել ======
+    renderIssueDetail(issues[0], 'issue-container');
+  </script>
+  <script type="module" src="/src/IssueDetail.js"></script>
+
+</body>
+</html>
